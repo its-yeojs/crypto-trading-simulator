@@ -1,0 +1,18 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+/app
+
+# User-generated data
+USERS_REGISTER.CSV
+USERS_WALLET.CSV
+USERS_TRADING.CSV
+TEMP_*.CSV
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
